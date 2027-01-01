@@ -1,13 +1,13 @@
 {
- "version": "0.3.0",
- "build": 4,
+ "version": "0.3.1",
+ "build": 5,
  "exe": "Torn Out.exe",
  "notes": [
-  "5 new worlds: Cards, Post Office, Sheet Music, Papyrus, Old Map",
-  "15 new bosses, also in Boss Rush and the Weekly",
-  "All new co-op: the page is torn in half, one of you on each side",
-  "Starts 3 times faster, and no more freeze between worlds",
-  "New in Settings: aim assist on or off"
+  "Co-op: a second and final boss stage, with three new tricks",
+  "The glove punch is fast now, no more slow motion",
+  "New jobs for Scissors, and a clearer way to cut",
+  "The last trains and the Ripper play in a new way. Losing trains no longer starts the place over",
+  "Invisible ink is different every time"
  ],
  "files": [
   {
@@ -144,9 +144,9 @@
   },
   {
    "p": "Torn Out_Data/Managed/Assembly-CSharp.dll",
-   "h": "efecd467306423477f146157b4356d11dade32c6c4a5826a441ba34d323ee47c",
-   "s": 3605504,
-   "z": 985873
+   "h": "98d6b5fb36138122254573e2f63bb3f1357d6b1c16a3c8a9d853540a4997926a",
+   "s": 3657216,
+   "z": 1000289
   },
   {
    "p": "Torn Out_Data/Managed/Mono.Security.dll",
@@ -1074,15 +1074,15 @@
   },
   {
    "p": "Torn Out_Data/boot.config",
-   "h": "0d960dc3fd871b3bfbbaed9c15fc0da3da8ea82372cd55122057be3e0d035f61",
+   "h": "43375ce271cf532bb010aed3dfc9505cddc0b90a3ef9da9ac235a4c8c24aa1bd",
    "s": 183,
-   "z": 159
+   "z": 160
   },
   {
    "p": "Torn Out_Data/data.unity3d",
-   "h": "fbdeafcd760a387429c1cb3ae51de06468d7dd76262fc3847dea4ad94bb63d86",
-   "s": 6066336,
-   "z": 5590595
+   "h": "c2199aa36c524a679c554eac760d44e38292a708efd3c13fd9628afc7041be31",
+   "s": 6066320,
+   "z": 5590554
   },
   {
    "p": "Torn Out_Data/resources.resource",
@@ -1170,8 +1170,8 @@
   }
  ],
  "pack": {
-  "h": "d6fe5f0076fc143fd35700bfecc5b3323592195bc86835aa5eb300ea31ab6938",
-  "z": 5863519,
+  "h": "8899988452d01240dbbc7e6af184d581c09ce3ca4fa0292282769fc2d806aaea",
+  "z": 5863520,
   "items": [
    "033426bea0795972bbc044256c344b873cd3d1ef7de37cb4c3a78b2b902dad0c",
    "0480575bfffefe5334246066479707b7ccd158f92203a1800c06d3d50375083b",
@@ -1180,7 +1180,6 @@
    "087d283410f66d9da4cdc2c27e1d7aba6cc0934f6a9a6aecae2649ee60e0c2c3",
    "08ccca4e9515432ffc6489d2fe2c4786fb8d3880a0dbfdf23c44aca008f2f0fb",
    "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d",
-   "0d960dc3fd871b3bfbbaed9c15fc0da3da8ea82372cd55122057be3e0d035f61",
    "145c0e1564fe0cd579117262828e257301ee8f9ece2c8f3d5861f59c1b6de6d0",
    "16c76ed429baf7905f25be45f46484aa062ee5c9ed1b554e8f1299a3fe671d2a",
    "1fcfc38839dcce4eb8596ac19399ac00375b4e3b143ac4523d97fc6abbcc97dd",
@@ -1206,6 +1205,7 @@
    "3edf08d965ec266e27f7224d8490d8656792a125fcb0605949605add7aab03b4",
    "3f6525c61204b60ce8cecf180bb0d6cfb1987b35474433cbc6c7edc6e27e3080",
    "40f39e8cee5f5a531b4010e18b807e8fe265b908dc58f959ecb7ebc6ea6cb11a",
+   "43375ce271cf532bb010aed3dfc9505cddc0b90a3ef9da9ac235a4c8c24aa1bd",
    "440f2eca8fd62fcb8ce9ec22871e0b786fd1fdea897cebd78ac91f015f0f9323",
    "4566d2b4f9b3f37a71cddd2ce5b701d88138e38976f7b8c73671f0ac8b7b528f",
    "45a35137bcbd7a0f7f96750ca5685a8e3269ec6bcff65c9b5d7b27a59a541e54",
@@ -1344,8 +1344,8 @@
   "z": 1901644
  },
  "android": {
-  "version": "0.3.0",
-  "s": 54204369,
-  "h": "42e14c394bb14e81f8a6da22ace2ae8c37629420e9ebd6f8fe69147e3c5bae6b"
+  "version": "0.3.1",
+  "s": 54289213,
+  "h": "d7ce0a20bd10e820ed28208ec7b7c7e86c58a5daabc5ac956e4591f7e2c9a39e"
  }
 }
